@@ -18,8 +18,8 @@ Image-based crack detection for material, e.g. LPBF Al6061 with 1 wt% TiB2> opti
 1. Extract images from the presentation slides (`ppt_to_img.ipynb`).
 2. Check and change image sizes (`size_checker&changer.ipynb`).
 3. Resize to a common size (`resize_img.ipynb`) and save to `images_resized/`.
-4. Label cracks and save masks to `label_mask/`.
-5. Export labels to `Output/`.
+4. Generate mask of cracks and save masks to `label_mask/`.
+5. Classifying processing parameter to `Output/`.
 
 ## Data details
 
@@ -29,10 +29,6 @@ Image-based crack detection for material, e.g. LPBF Al6061 with 1 wt% TiB2> opti
 - Mask values: < 0 = background, 255 = crack>
 - Naming: image `n.tiff` pairs with mask `n.png`
 
-## Requirements
-
-- Python 3
-- <opencv-python, numpy, pandas, jupyter>
 
 ## Author
 
