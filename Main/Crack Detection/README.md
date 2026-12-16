@@ -9,7 +9,7 @@ Image-based crack detection for material, e.g. LPBF Al6061 with 1 wt% TiB2> opti
 | `slide_images/` | Original images extracted from the slides (.tiff), numbered 1 to 127 |
 | `images_resized/` | Images resized to <2336 x 1750> for model input (.tiff) |
 | `label_mask/` | Ground-truth crack masks (.png), one per image with the same number |
-| `Img_Modify Code/` | Notebooks for converting slides to images, resizing and checking image size |
+| `Img_Modify Code/` | Contain python script for converting slides to images, resizing and checking image size |
 | `Output/` | Crack labels as `Label_cracks.xlsx` and `Labelcracks.csv` |
 | `Parameter/` | <describe, e.g. processing or training parameters> |
 
