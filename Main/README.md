@@ -42,44 +42,10 @@ The task is formulated as a **supervised machine learning problem**: the model i
 3. **Crack density.** Crack density is calculated from the predicted mask and used to compare processing conditions.
 
 ```
-Optical micrograph ─┐
-                    ├─→ Model ─→ Crack mask ─→ Crack density
+Optical micrograph   ─┐
+                      ├─→ Model ─→ Crack mask ─→ Crack density
 Processing parameters ┘
 ```
-
----
-
-## Repository Structure
-
-```
-Winter_Intern/
-└── Main/
-    └── Crack Detection/
-        ├── slide_images/      # Micrographs extracted from the source presentation
-        ├── images_resized/    # Micrographs resized to a common size (2336 × 1750)
-        ├── label_mask/        # Labelled crack masks (white = crack, black = background)
-        ├── Parameter/         # Processing parameters for each sample
-        ├── Img_Modify Code/   # Scripts for extracting, resizing and cleaning images
-        └── Output/            # Model outputs and results
-```
-
-*(Adjust the folder descriptions above if they differ from your actual contents.)*
-
----
-
-## Data
-
-- **Images:** optical micrographs of 3D-printed metal samples, saved as TIFF.
-- **Masks:** binary PNG images with the same size as the micrographs. Each mask is named to match its image (for example, `1.tiff` → `1.png`).
-- **Parameters:** printing parameters recorded for each sample.
-
-### Preprocessing
-
-- Images and masks are resized to a common resolution.
-- Masks are thresholded so that every pixel is exactly 0 or 255.
-- Scale-bar regions are excluded from the masks.
-
----
 
 ## Evaluation
 
